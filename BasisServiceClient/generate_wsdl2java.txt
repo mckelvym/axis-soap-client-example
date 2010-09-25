@@ -1,1 +1,5 @@
 java -cp axis.jar:wsdl4j-1.5.1.jar:commons-discovery-0.2.jar:commons-logging-1.0.4.jar:jaxrpc.jar:log4j-1.2.8.jar:saaj.jar org.apache.axis.wsdl.WSDL2Java <WSDLSource>
+
+http://ws.apache.org/axis/java/user-guide.html#UsingWSDLWithAxis
+http://ws.apache.org/axis/java/user-guide.html
+https://rantincsharp.wordpress.com/2008/10/14/a-simple-soap-web-service-example-in-eclipse-ganymede/
